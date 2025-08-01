@@ -1,0 +1,64 @@
+div{
+    background-color: darkblue;
+    width: auto;
+    height: 100vh;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+    color: yellow;
+}
+
+.span1{
+    color: green;
+}
+
+.span2{
+    color: green;
+}
+
+p{
+    color: white;
+    text-align: center;
+}
+
+.r{
+    border: 5px solid yellow;
+}
+
+table,
+thead,
+tbody,
+tr,
+th,
+td{
+    border: 1px solid yellow;
+    border-collapse: collapse;
+}
+.f{
+    width: 200px;
+    color: white;
+    text-align: center;
+}
+.d{
+    width: 400px;
+    color: white;
+    text-align: center;
+}
+.a{
+    width: 400px;
+    color: white;
+    text-align: center;
+}
+input{
+    width: 1300px;
+    height: 20px;
+}
+button{
+    text-align: center;
+    background-color: yellow;
+    border-radius: 30px;
+    width: 300px;
+    height: 30px;
+}
